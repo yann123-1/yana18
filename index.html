@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Programming Assignment</title>
+    <style>
+        /* 整體容器設定，讓內容稍微離開邊緣 */
+        body {
+            padding: 20px;
+            font-family: serif;
+        }
+
+        /* Heading 1: 上方有粗黑線，且有粉紅色文字陰影 */
+        h1 {
+            font-size: 3em;
+            border-top: 5px solid black; /* 上方實線 */
+            display: inline-block;       /* 使邊框寬度隨文字長度縮放 */
+            text-shadow: 3px 3px 0px pink; /* 粉紅色偏移陰影 */
+            margin-bottom: 20px;
+            padding-top: 5px;
+        }
+
+        /* Heading 2: 斜體加粗，並有黃色實線邊框包圍 */
+        h2 {
+            font-style: italic;
+            font-weight: bold;
+            border: 2px solid yellow;    /* 黃色實線邊框 */
+            padding: 5px 10px;           /* 增加內邊距讓文字不貼邊 */
+            width: fit-content;          /* 讓框度符合文字寬度 (可選) */
+            /* 若要像圖片中橫跨整行，請刪除上一行 width 屬性 */
+        }
+
+        /* Heading 3: 右對齊、加粗且有底線 */
+        h3 {
+            text-align: right;           /* 文字向右對齊 */
+            text-decoration: underline;  /* 加底線 */
+            font-weight: bold;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>This is heading 1</h1>
+
+    <br> <h2>This is heading 2</h2>
+
+    <h3>This is heading 3</h3>
+
+</body>
+</html>
